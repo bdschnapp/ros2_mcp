@@ -1,0 +1,13 @@
+# Local rosdep source for dependencies not yet in Ubuntu apt.
+# Register in CI with:
+#   echo "yaml file://$(pwd)/rosdep.yaml" | sudo tee /etc/ros/rosdep/sources.list.d/10-local.list
+#
+# To submit python3-mcp to the upstream rosdep index, open a PR against:
+#   https://github.com/ros/rosdistro/blob/master/rosdep/python.yaml
+python3-mcp:
+  ubuntu:
+    pip:
+      packages: [mcp]
+  debian:
+    pip:
+      packages: [mcp]
